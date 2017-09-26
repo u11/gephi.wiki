@@ -1,0 +1,12 @@
+1.先去下载Maven
+
+
+2.按照https://github.com/gephi/gephi/wiki/How-to-build-Gephi进行搞。。。
+
+
+```
+mvn nbm:cluster-app nbm:run-platform
+等待mvn自动下载即可。。。。
+```
+
+结果兄弟给的gephi-0.8.2-beta.sources.tar.gz解压出来的跑不了。于是重新clone重新搞
