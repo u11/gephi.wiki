@@ -1,3 +1,8 @@
 配置maven的环境变量。
 
 https://jingyan.baidu.com/article/cb5d61050b8ee7005d2fe04e.html
+
+maven代理需要设置下 不然慢成狗了
+http://blog.csdn.net/lj402159806/article/details/54018763
+
+直接修改D:\backup\apache-maven-3.5.0\conf下的settings.xml即可。
